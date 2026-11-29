@@ -1276,6 +1276,35 @@
       "verified": "2026-09-07",
       "year": 2021
     },
+    "Happiness": {
+      "directors": [
+        "Todd Solondz"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdb_id": "tt0147612",
+      "imdb_rating": 7.7,
+      "key": "Happiness",
+      "letterboxd": "https://letterboxd.com/film/happiness/",
+      "overview": "The lives of several individuals intertwine as they go about their lives in their own unique ways, engaging in acts which society as a whole might find disturbing in a desperate search for human connection.",
+      "parent": null,
+      "poster": "/rYfUcEV88Z3gENrfYTE6i8yBkDr.jpg",
+      "role": "item",
+      "rt_audience": null,
+      "rt_critic": null,
+      "runtime": 140,
+      "section": "films",
+      "source_notes": [
+        "Rotten Tomatoes has no Tomatometer for this title on OMDb",
+        "RT audience score and Theatrical_Score have no free API source; set them in overrides.toml"
+      ],
+      "title": "Happiness",
+      "tmdb_id": 10683,
+      "verified": "2026-11-29",
+      "year": 1998
+    },
     "Hereditary": {
       "directors": [
         "Ari Aster"
@@ -2157,6 +2186,34 @@
       "verified": "2026-10-04",
       "year": 2004
     },
+    "Night of the Living Dead": {
+      "directors": [
+        "George A. Romero"
+      ],
+      "genres": [
+        "Horror"
+      ],
+      "imdb_id": "tt0063350",
+      "imdb_rating": 7.8,
+      "key": "Night of the Living Dead",
+      "letterboxd": "https://letterboxd.com/film/night-of-the-living-dead/",
+      "overview": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+      "parent": null,
+      "poster": "/cnVAhFo8S8tVQL91RKmK53ZoXUD.jpg",
+      "role": "item",
+      "rt_audience": null,
+      "rt_critic": null,
+      "runtime": 96,
+      "section": "films",
+      "source_notes": [
+        "Rotten Tomatoes has no Tomatometer for this title on OMDb",
+        "RT audience score and Theatrical_Score have no free API source; set them in overrides.toml"
+      ],
+      "title": "Night of the Living Dead",
+      "tmdb_id": 10331,
+      "verified": "2026-11-29",
+      "year": 1968
+    },
     "No Time to Die (2021)": {
       "directors": [
         "Cary Joji Fukunaga"
@@ -2481,6 +2538,35 @@
       "tmdb_id": 10764,
       "verified": "2026-09-07",
       "year": 2008
+    },
+    "Raging Bull": {
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "imdb_id": "tt0081398",
+      "imdb_rating": 8.1,
+      "key": "Raging Bull",
+      "letterboxd": "https://letterboxd.com/film/raging-bull/",
+      "overview": "The life of boxer Jake LaMotta, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
+      "parent": null,
+      "poster": "/1WV7WlTS8LI1L5NkCgjWT9GSW3O.jpg",
+      "role": "item",
+      "rt_audience": null,
+      "rt_critic": null,
+      "runtime": 129,
+      "section": "films",
+      "source_notes": [
+        "Rotten Tomatoes has no Tomatometer for this title on OMDb",
+        "RT audience score and Theatrical_Score have no free API source; set them in overrides.toml"
+      ],
+      "title": "Raging Bull",
+      "tmdb_id": 1578,
+      "verified": "2026-11-29",
+      "year": 1980
     },
     "Rear Window (1954)": {
       "directors": [
@@ -3311,6 +3397,35 @@
       "verified": "2026-09-07",
       "year": 2008
     },
+    "The Elephant Man": {
+      "directors": [
+        "David Lynch"
+      ],
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "imdb_id": "tt0080678",
+      "imdb_rating": 8.2,
+      "key": "The Elephant Man",
+      "letterboxd": "https://letterboxd.com/film/the-elephant-man/",
+      "overview": "A Victorian surgeon rescues a heavily disfigured man being mistreated by his \"owner\" as a side-show freak. Behind his monstrous façade, there is revealed a person of great intelligence and sensitivity.",
+      "parent": null,
+      "poster": "/u0wpPYjuSt8DIe1Y3Vapnh8jcKE.jpg",
+      "role": "item",
+      "rt_audience": null,
+      "rt_critic": null,
+      "runtime": 124,
+      "section": "films",
+      "source_notes": [
+        "Rotten Tomatoes has no Tomatometer for this title on OMDb",
+        "RT audience score and Theatrical_Score have no free API source; set them in overrides.toml"
+      ],
+      "title": "The Elephant Man",
+      "tmdb_id": 1955,
+      "verified": "2026-11-29",
+      "year": 1980
+    },
     "The Fifth Element": {
       "directors": [
         "Luc Besson"
@@ -3799,6 +3914,35 @@
       "tmdb_id": 107985,
       "verified": "2026-09-07",
       "year": 2013
+    },
+    "Trainspotting": {
+      "directors": [
+        "Danny Boyle"
+      ],
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "imdb_id": "tt0117951",
+      "imdb_rating": 8.1,
+      "key": "Trainspotting",
+      "letterboxd": "https://letterboxd.com/film/trainspotting/",
+      "overview": "Heroin addict Mark Renton stumbles through bad ideas and sobriety attempts with his unreliable friends --Sick Boy, Begbie, Spud and Tommy. He also has an underage girlfriend, Diane, along for the ride. After cleaning up and moving from Edinburgh to London, Mark finds he can't escape the life he left behind as Begbie and Sick Boy come knocking.",
+      "parent": null,
+      "poster": "/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
+      "role": "item",
+      "rt_audience": null,
+      "rt_critic": null,
+      "runtime": 94,
+      "section": "films",
+      "source_notes": [
+        "Rotten Tomatoes has no Tomatometer for this title on OMDb",
+        "RT audience score and Theatrical_Score have no free API source; set them in overrides.toml"
+      ],
+      "title": "Trainspotting",
+      "tmdb_id": 627,
+      "verified": "2026-11-29",
+      "year": 1996
     },
     "Twin Peaks: Fire Walk with Me": {
       "directors": [
