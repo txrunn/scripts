@@ -14,6 +14,7 @@ import sys
 import tempfile
 import unittest
 from contextlib import redirect_stdout, redirect_stderr
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -1080,6 +1081,92 @@ class FingerprintTests(unittest.TestCase):
         a = bcol.fingerprint(self.entries("Alien"), {})
         b = bcol.fingerprint(self.entries("Alien"), {"Alien": {"rt_audience": 94}})
         self.assertNotEqual(a, b)
+
+
+class VerifySeverityTests(unittest.TestCase):
+    """A degraded upstream must not make adding a disc impossible.
+
+    OMDb stopped carrying a Rotten Tomatoes entry for the probe title, and
+    because that check was a FAIL the whole workflow refused to run -- the
+    build never reached the point of adding anything. The build itself has
+    always handled a missing Tomatometer per title, and an absent OMDb key is
+    only a WARN, so a key that returns one fewer field must not be fatal.
+    """
+
+    # Everything except OMDb is stubbed healthy, so the exit code reflects the
+    # OMDb condition under test and nothing else.
+    MOVIE = {"id": 78, "runtime": 117, "genres": [{"name": "Science Fiction"}],
+             "imdb_id": "tt0083658", "poster_path": "/x.jpg",
+             "credits": {"crew": [{"job": "Director", "name": "Ridley Scott"}]}}
+    SHOW = {"id": 90790, "first_air_date": "2019-10-27", "number_of_episodes": 7,
+            "episode_run_time": [60]}
+
+    def run_verify(self, omdb_payload):
+        args = type("A", (), {"collection": self.collection, "overrides": self.overrides,
+                              "cache": self.cache})()
+        with mock.patch.object(bcol, "omdb_lookup", return_value=omdb_payload), \
+             mock.patch.object(bcol, "tmdb_search", return_value={"id": 78}), \
+             mock.patch.object(bcol, "tmdb_movie", return_value=self.MOVIE), \
+             mock.patch.object(bcol, "resolve_letterboxd",
+                               return_value="https://letterboxd.com/film/blade-runner/"), \
+             mock.patch.object(bcol, "tv_search", return_value={"id": 90790}), \
+             mock.patch.object(bcol, "tv_show", return_value=self.SHOW):
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                code = bcol.mode_verify(args, {"tmdb": "k", "omdb": "k"})
+        return code, buf.getvalue()
+
+    def test_the_stubs_are_otherwise_healthy(self):
+        """Guards the tests below: without this, a FAIL elsewhere hides the point."""
+        code, out = self.run_verify(
+            {"Response": "True", "Title": "Blade Runner", "imdbRating": "8.1",
+             "Ratings": [{"Source": "Rotten Tomatoes", "Value": "89%"}]}
+        )
+        self.assertNotIn("FAIL", out)
+        self.assertEqual(code, 0)
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.collection = os.path.join(self.tmp.name, "collection.txt")
+        self.overrides = os.path.join(self.tmp.name, "overrides.toml")
+        self.cache = os.path.join(self.tmp.name, "metadata.json")
+        with open(self.collection, "w", encoding="utf-8") as fh:
+            fh.write("[films]\nAlien (1979)\n")
+        with open(self.overrides, "w", encoding="utf-8") as fh:
+            fh.write("")
+
+    def test_missing_rotten_tomatoes_is_a_warning_not_a_failure(self):
+        code, out = self.run_verify(
+            {"Response": "True", "Title": "Blade Runner", "imdbRating": "8.1",
+             "Ratings": [{"Source": "Internet Movie Database", "Value": "8.1/10"}]}
+        )
+        line = [l for l in out.splitlines() if "Rotten Tomatoes" in l][0]
+        self.assertIn("WARN", line)
+        self.assertNotIn("FAIL", line)
+        self.assertEqual(code, 0, "a missing Tomatometer must not block the run")
+
+    def test_missing_rotten_tomatoes_says_what_it_costs(self):
+        _, out = self.run_verify(
+            {"Response": "True", "Title": "Blade Runner", "imdbRating": "8.1",
+             "Ratings": []}
+        )
+        self.assertIn("no Tomatometer", out)
+
+    def test_a_present_tomatometer_still_passes(self):
+        code, out = self.run_verify(
+            {"Response": "True", "Title": "Blade Runner", "imdbRating": "8.1",
+             "Ratings": [{"Source": "Rotten Tomatoes", "Value": "89%"}]}
+        )
+        line = [l for l in out.splitlines() if "Rotten Tomatoes" in l][0]
+        self.assertIn("PASS", line)
+        self.assertIn("89%", line)
+        self.assertEqual(code, 0)
+
+    def test_omdb_not_responding_is_still_fatal(self):
+        """Degradation is tolerated; a broken key or dead endpoint is not."""
+        code, _ = self.run_verify({"Response": "False"})
+        self.assertEqual(code, 1)
 
 
 if __name__ == "__main__":

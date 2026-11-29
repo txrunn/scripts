@@ -1778,8 +1778,19 @@ def mode_verify(args, keys):
             check("OMDb has imdbRating", _number(omdb.get("imdbRating")) is not None,
                   str(omdb.get("imdbRating")))
             critic = rt_critic_from(omdb)
-            check("OMDb Ratings carry Rotten Tomatoes", critic is not None,
-                  f"{critic}%" if critic is not None else "absent")
+            # WARN, not FAIL. A missing Tomatometer is a condition the build
+            # already handles per title -- it notes "Rotten Tomatoes has no
+            # Tomatometer for this title on OMDb" in source_notes and carries
+            # on -- and having no OMDb key at all is only a WARN above. Failing
+            # here made a working key that returns one fewer field worse than
+            # no key, and took the whole run down with it: adding a disc became
+            # impossible because a probe title lost its RT entry upstream.
+            results.append((
+                "OMDb Ratings carry Rotten Tomatoes",
+                "PASS" if critic is not None else "WARN",
+                f"{critic}%" if critic is not None
+                else "absent -- new titles will have no Tomatometer",
+            ))
             results.append((
                 "OMDb carries an RT audience score", "INFO",
                 "no -- expected; audience scores come from overrides.toml",
