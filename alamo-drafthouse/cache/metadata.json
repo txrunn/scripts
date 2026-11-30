@@ -603,6 +603,14 @@
     "v": 2,
     "year": "1973"
   },
+  "gremlins": {
+    "checked": "2026-11-30",
+    "tmdb_id": 927,
+    "tmdb_title": "Gremlins",
+    "trailer": "https://www.youtube.com/watch?v=WeNVftiefOE",
+    "v": 2,
+    "year": "1984"
+  },
   "guest-selects-ghost-dog-the-way-of-the-samurai": {
     "checked": "2026-09-10",
     "tmdb_id": 4816,
@@ -652,10 +660,26 @@
     "v": 2,
     "year": "2026"
   },
+  "jumanji-open-world": {
+    "checked": "2026-11-30",
+    "tmdb_id": 1260649,
+    "tmdb_title": "Jumanji: Open World",
+    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+    "v": 2,
+    "year": "2026"
+  },
   "ken-russells-the-devils": {
     "checked": "2026-10-27",
     "tmdb_id": null,
     "v": 2
+  },
+  "krampus": {
+    "checked": "2026-11-30",
+    "tmdb_id": 287903,
+    "tmdb_title": "Krampus",
+    "trailer": "https://www.youtube.com/watch?v=h6cVyoMH4QE",
+    "v": 2,
+    "year": "2015"
   },
   "linkin-park-unshatter": {
     "checked": "2026-09-09",
