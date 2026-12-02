@@ -96,6 +96,14 @@
     "v": 2,
     "year": "2026"
   },
+  "blue-ruin": {
+    "checked": "2026-12-02",
+    "tmdb_id": 188166,
+    "tmdb_title": "Blue Ruin",
+    "trailer": "https://www.youtube.com/watch?v=hCXRTdzkDas",
+    "v": 2,
+    "year": "2014"
+  },
   "blue-velvet": {
     "checked": "2026-09-09",
     "tmdb_id": 793,
@@ -456,6 +464,14 @@
     "tmdb_id": null,
     "v": 2
   },
+  "film-club-meet-me-in-st-louis": {
+    "checked": "2026-12-02",
+    "tmdb_id": 909,
+    "tmdb_title": "Meet Me in St. Louis",
+    "trailer": "https://www.youtube.com/watch?v=dLNa7mp0wWo",
+    "v": 2,
+    "year": "1944"
+  },
   "film-club-network": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/qZomlHsaALUtkFeMDwdYmwS2Pbo.jpg",
@@ -602,6 +618,14 @@
     "trailer": null,
     "v": 2,
     "year": "1973"
+  },
+  "green-room": {
+    "checked": "2026-12-02",
+    "tmdb_id": 313922,
+    "tmdb_title": "Green Room",
+    "trailer": "https://www.youtube.com/watch?v=Q8XSARX3DQg",
+    "v": 2,
+    "year": "2016"
   },
   "gremlins": {
     "checked": "2026-11-30",
@@ -816,6 +840,14 @@
     "v": 2,
     "year": "2004"
   },
+  "murder-party": {
+    "checked": "2026-12-02",
+    "tmdb_id": 862734,
+    "tmdb_title": "Murder Party",
+    "trailer": null,
+    "v": 2,
+    "year": "2022"
+  },
   "mystery-machine-9-14-2026": {
     "checked": "2026-09-09",
     "tmdb_id": null,
@@ -875,6 +907,14 @@
     "checked": "2026-09-23",
     "tmdb_id": null,
     "v": 2
+  },
+  "paper-tiger": {
+    "checked": "2026-12-02",
+    "tmdb_id": 1381273,
+    "tmdb_title": "Paper Tiger",
+    "trailer": "https://www.youtube.com/watch?v=MLwTyQOhBkw",
+    "v": 2,
+    "year": "2026"
   },
   "planes-trains-automobiles": {
     "checked": "2026-10-27",
@@ -1431,6 +1471,14 @@
     "tmdb_id": 1283515,
     "tmdb_title": "Verity",
     "trailer": "https://www.youtube.com/watch?v=xdPMKhjMSFs",
+    "v": 2,
+    "year": "2026"
+  },
+  "violent-night-2": {
+    "checked": "2026-12-02",
+    "tmdb_id": 1078446,
+    "tmdb_title": "Violent Night 2",
+    "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
     "v": 2,
     "year": "2026"
   },
