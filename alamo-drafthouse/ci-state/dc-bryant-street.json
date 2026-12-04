@@ -15,6 +15,11 @@
       "found_at": "2026-11-05T19:15:56",
       "title": "Red Rocket"
     },
+    "a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight": {
+      "first_seen": "2026-12-04",
+      "found_at": "2026-12-04T12:56:24",
+      "title": "The Green Knight"
+    },
     "advance-screening-dune-part-three-the-big-show-insider-screening": {
       "first_seen": "2026-08-25",
       "title": "Dune: Part Three"
@@ -990,6 +995,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-02T05:50:15",
+  "updated": "2026-12-04T12:56:24",
   "version": 1
 }
