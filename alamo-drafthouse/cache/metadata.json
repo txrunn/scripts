@@ -278,6 +278,14 @@
     "v": 2,
     "year": "2026"
   },
+  "dune-2021": {
+    "checked": "2026-12-04",
+    "tmdb_id": 438631,
+    "tmdb_title": "Dune",
+    "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
+    "v": 2,
+    "year": "2021"
+  },
   "dune-part-three": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -286,6 +294,14 @@
     "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
     "v": 2,
     "year": "2026"
+  },
+  "dune-part-two": {
+    "checked": "2026-12-04",
+    "tmdb_id": 693134,
+    "tmdb_title": "Dune: Part Two",
+    "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
+    "v": 2,
+    "year": "2024"
   },
   "ebenezer": {
     "checked": "2026-11-10",

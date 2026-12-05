@@ -172,9 +172,19 @@
       "found_at": "2026-10-20T15:15:47",
       "title": "Dune: Part Three"
     },
+    "dune-2021": {
+      "first_seen": "2026-12-04",
+      "found_at": "2026-12-04T19:56:35",
+      "title": "Dune (2021)"
+    },
     "dune-part-three": {
       "first_seen": "2026-08-25",
       "title": "Dune: Part Three"
+    },
+    "dune-part-two": {
+      "first_seen": "2026-12-04",
+      "found_at": "2026-12-04T19:56:35",
+      "title": "Dune: Part Two"
     },
     "ebenezer": {
       "first_seen": "2026-11-10",
@@ -995,6 +1005,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-04T12:56:24",
+  "updated": "2026-12-04T19:56:35",
   "version": 1
 }
