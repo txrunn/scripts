@@ -858,6 +858,11 @@
       "first_seen": "2026-09-23",
       "title": "The History of Concrete"
     },
+    "the-holiday-20th-anniversary": {
+      "first_seen": "2026-12-08",
+      "found_at": "2026-12-08T15:24:31",
+      "title": "The Holiday 20th Anniversary"
+    },
     "the-hunger-games-sunrise-on-the-reaping": {
       "first_seen": "2026-10-28",
       "found_at": "2026-10-28T12:01:09",
@@ -1010,6 +1015,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-05T04:01:27",
+  "updated": "2026-12-08T15:24:31",
   "version": 1
 }

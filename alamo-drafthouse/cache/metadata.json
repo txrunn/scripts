@@ -1345,6 +1345,11 @@
     "v": 2,
     "year": "2026"
   },
+  "the-holiday-20th-anniversary": {
+    "checked": "2026-12-08",
+    "tmdb_id": null,
+    "v": 2
+  },
   "the-hunger-games-sunrise-on-the-reaping": {
     "checked": "2026-10-28",
     "tmdb_id": 1300968,
