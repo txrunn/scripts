@@ -635,6 +635,11 @@
     "v": 2,
     "year": "2026"
   },
+  "godzilla-minus-zero-minus-color": {
+    "checked": "2026-12-09",
+    "tmdb_id": null,
+    "v": 2
+  },
   "godzilla-vs-mechagodzilla": {
     "checked": "2026-10-06",
     "tmdb_id": 38582,
@@ -699,6 +704,14 @@
     "trailer": "https://www.youtube.com/watch?v=ODnHr2Emnf0",
     "v": 2,
     "year": "2026"
+  },
+  "how-the-grinch-stole-christmas": {
+    "checked": "2026-12-09",
+    "tmdb_id": 8871,
+    "tmdb_title": "How the Grinch Stole Christmas",
+    "trailer": "https://www.youtube.com/watch?v=myTaigPrbsg",
+    "v": 2,
+    "year": "2000"
   },
   "i-play-rocky": {
     "checked": "2026-10-30",
@@ -1392,6 +1405,14 @@
     "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
     "v": 2,
     "year": "2026"
+  },
+  "the-polar-express": {
+    "checked": "2026-12-09",
+    "tmdb_id": 5255,
+    "tmdb_title": "The Polar Express",
+    "trailer": "https://www.youtube.com/watch?v=eHvSH2EoLLc",
+    "v": 2,
+    "year": "2004"
   },
   "the-rocky-horror-picture-show": {
     "checked": "2026-10-01",
