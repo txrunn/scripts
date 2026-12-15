@@ -966,6 +966,14 @@
     "v": 2,
     "year": "2026"
   },
+  "perfect-blue": {
+    "checked": "2026-12-15",
+    "tmdb_id": 10494,
+    "tmdb_title": "Perfect Blue",
+    "trailer": "https://www.youtube.com/watch?v=UXQraSkOOGs",
+    "v": 2,
+    "year": "1998"
+  },
   "planes-trains-automobiles": {
     "checked": "2026-10-27",
     "tmdb_id": null,
@@ -1297,6 +1305,14 @@
     "tmdb_id": null,
     "v": 2
   },
+  "the-angry-birds-movie-3": {
+    "checked": "2026-12-15",
+    "tmdb_id": 1300926,
+    "tmdb_title": "The Angry Birds Movie 3",
+    "trailer": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+    "v": 2,
+    "year": "2026"
+  },
   "the-apartment": {
     "checked": "2026-11-12",
     "tmdb_id": 284,
@@ -1320,6 +1336,14 @@
     "trailer": "https://www.youtube.com/watch?v=SxEqB--5ToI",
     "v": 2,
     "year": "1996"
+  },
+  "the-debut": {
+    "checked": "2026-12-15",
+    "tmdb_id": 1391239,
+    "tmdb_title": "The Debut",
+    "trailer": "https://www.youtube.com/watch?v=clyzHmBx43E",
+    "v": 2,
+    "year": "2026"
   },
   "the-dog-stars": {
     "checked": "2026-09-09",
