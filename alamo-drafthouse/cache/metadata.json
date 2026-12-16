@@ -136,6 +136,14 @@
     "v": 2,
     "year": "1986"
   },
+  "boogie-nights": {
+    "checked": "2026-12-16",
+    "tmdb_id": 4995,
+    "tmdb_title": "Boogie Nights",
+    "trailer": "https://www.youtube.com/watch?v=RQL36MyOR5o",
+    "v": 2,
+    "year": "1997"
+  },
   "buddy-2026": {
     "checked": "2026-09-09",
     "tmdb_id": 1514026,
@@ -430,6 +438,14 @@
     "v": 2,
     "year": "2026"
   },
+  "event-horizon": {
+    "checked": "2026-12-16",
+    "tmdb_id": 8413,
+    "tmdb_title": "Event Horizon",
+    "trailer": "https://www.youtube.com/watch?v=Ix9CHnOo94k",
+    "v": 2,
+    "year": "1997"
+  },
   "everything-everywhere-all-at-once": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
@@ -438,6 +454,14 @@
     "trailer": "https://www.youtube.com/watch?v=wxN1T1uxQ2g",
     "v": 2,
     "year": "2022"
+  },
+  "face-off": {
+    "checked": "2026-12-16",
+    "tmdb_id": 754,
+    "tmdb_title": "Face/Off",
+    "trailer": "https://www.youtube.com/watch?v=3zebJ_NoduE",
+    "v": 2,
+    "year": "1997"
   },
   "fallen-angels-by-noel-coward": {
     "checked": "2026-09-09",
@@ -632,6 +656,14 @@
     "v": 2,
     "year": "1998"
   },
+  "gattaca": {
+    "checked": "2026-12-16",
+    "tmdb_id": 782,
+    "tmdb_title": "Gattaca",
+    "trailer": "https://www.youtube.com/watch?v=NIIZ2P-fiyI",
+    "v": 2,
+    "year": "1997"
+  },
   "ghost-in-the-shell-dubbed": {
     "checked": "2026-09-12",
     "tmdb_id": 315837,
@@ -716,6 +748,14 @@
     "trailer": "https://www.youtube.com/watch?v=2Orp73nufs0",
     "v": 2,
     "year": "1978"
+  },
+  "henry-fool": {
+    "checked": "2026-12-16",
+    "tmdb_id": 37410,
+    "tmdb_title": "Henry Fool",
+    "trailer": "https://www.youtube.com/watch?v=tmF9RIJVmsw",
+    "v": 2,
+    "year": "1998"
   },
   "hexed": {
     "checked": "2026-10-20",
@@ -930,6 +970,14 @@
     "v": 2,
     "year": "2022"
   },
+  "my-best-friends-wedding": {
+    "checked": "2026-12-16",
+    "tmdb_id": 8874,
+    "tmdb_title": "My Best Friend's Wedding",
+    "trailer": "https://www.youtube.com/watch?v=T2RzkwK3BtU",
+    "v": 2,
+    "year": "1997"
+  },
   "mystery-machine-9-14-2026": {
     "checked": "2026-09-09",
     "tmdb_id": null,
@@ -1083,6 +1131,14 @@
     "v": 2,
     "year": "1999"
   },
+  "queer-film-theory-101-happy-together": {
+    "checked": "2026-12-16",
+    "tmdb_id": 18329,
+    "tmdb_title": "Happy Together",
+    "trailer": "https://www.youtube.com/watch?v=5VPvFaAWX9U",
+    "v": 2,
+    "year": "1997"
+  },
   "queer-film-theory-101-the-birdcage": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/4IpC35BoA5aRO0Q1DpFGJ8iKKYq.jpg",
@@ -1146,6 +1202,14 @@
     "trailer": "https://www.youtube.com/watch?v=anF5XiN8QY8",
     "v": 2,
     "year": "2003"
+  },
+  "sad-girl-cinema-club-eves-bayou": {
+    "checked": "2026-12-16",
+    "tmdb_id": 45153,
+    "tmdb_title": "Eve's Bayou",
+    "trailer": "https://www.youtube.com/watch?v=6mXU9qVFRpM",
+    "v": 2,
+    "year": "1997"
   },
   "sad-girl-cinema-club-little-women-2019": {
     "checked": "2026-10-27",
@@ -1394,6 +1458,11 @@
     "trailer": "https://www.youtube.com/watch?v=qJu9nfVCQmk",
     "v": 2,
     "year": "1991"
+  },
+  "the-end-of-evangelion": {
+    "checked": "2026-12-16",
+    "tmdb_id": null,
+    "v": 2
   },
   "the-exorcist": {
     "checked": "2026-10-16",

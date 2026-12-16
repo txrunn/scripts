@@ -86,6 +86,11 @@
       "first_seen": "2026-09-09",
       "title": "Blue Velvet"
     },
+    "boogie-nights": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Boogie Nights"
+    },
     "buddy-2026": {
       "first_seen": "2026-08-27",
       "title": "Buddy (2026)"
@@ -259,9 +264,19 @@
       "first_seen": "2026-09-23",
       "title": "Ernie & Emma"
     },
+    "event-horizon": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Event Horizon"
+    },
     "everything-everywhere-all-at-once": {
       "first_seen": "2026-09-01",
       "title": "EVERYTHING EVERYWHERE ALL AT ONCE"
+    },
+    "face-off": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Face/Off"
     },
     "fallen-angels-by-noel-coward": {
       "first_seen": "2026-08-25",
@@ -389,6 +404,11 @@
       "found_at": "2026-10-20T15:15:47",
       "title": "Scooby-Doo on Zombie Island"
     },
+    "gattaca": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Gattaca"
+    },
     "ghost-2-big-to-rig": {
       "first_seen": "2026-08-25",
       "title": "GHOST: 2 Big To Rig"
@@ -446,6 +466,11 @@
     "harry-potter-and-the-sorcerers-stone": {
       "first_seen": "2026-08-25",
       "title": "HARRY POTTER AND THE SORCERER'S STONE"
+    },
+    "henry-fool": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Henry Fool"
     },
     "hexed": {
       "first_seen": "2026-10-20",
@@ -593,6 +618,11 @@
       "found_at": "2026-12-02T05:50:15",
       "title": "Murder Party"
     },
+    "my-best-friends-wedding": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "My Best Friend's Wedding"
+    },
     "mystery-machine-9-14-2026": {
       "first_seen": "2026-09-09",
       "title": "Mystery Machine (9/14/2026)"
@@ -686,6 +716,11 @@
       "found_at": "2026-10-27T17:18:24",
       "title": "Eyes Wide Shut"
     },
+    "queer-film-theory-101-happy-together": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Happy Together"
+    },
     "queer-film-theory-101-the-birdcage": {
       "first_seen": "2026-08-25",
       "title": "The Birdcage"
@@ -723,6 +758,11 @@
     "sad-girl-cinema-club-a-tale-of-two-sisters": {
       "first_seen": "2026-09-19",
       "title": "A Tale of Two Sisters"
+    },
+    "sad-girl-cinema-club-eves-bayou": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "Eve's Bayou"
     },
     "sad-girl-cinema-club-little-women-2019": {
       "first_seen": "2026-10-27",
@@ -885,6 +925,11 @@
     "the-doors": {
       "first_seen": "2026-08-25",
       "title": "The Doors"
+    },
+    "the-end-of-evangelion": {
+      "first_seen": "2026-12-16",
+      "found_at": "2026-12-16T16:43:01",
+      "title": "The End of Evangelion"
     },
     "the-end-of-oak-street": {
       "first_seen": "2026-08-25",
@@ -1070,6 +1115,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-15T20:09:43",
+  "updated": "2026-12-16T16:43:01",
   "version": 1
 }
