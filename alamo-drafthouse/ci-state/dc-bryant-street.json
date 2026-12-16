@@ -46,6 +46,11 @@
       "first_seen": "2026-08-25",
       "title": "Angel Heart"
     },
+    "artificial": {
+      "first_seen": "2026-12-15",
+      "found_at": "2026-12-15T20:09:43",
+      "title": "Artificial"
+    },
     "avengers-doomsday": {
       "first_seen": "2026-08-25",
       "title": "Avengers: Doomsday"
@@ -195,6 +200,11 @@
       "first_seen": "2026-11-10",
       "found_at": "2026-11-10T18:19:20",
       "title": "Ebenezer"
+    },
+    "elf": {
+      "first_seen": "2026-12-15",
+      "found_at": "2026-12-15T20:09:43",
+      "title": "Elf"
     },
     "elsinore": {
       "first_seen": "2026-11-05",
@@ -424,6 +434,11 @@
       "first_seen": "2026-09-10",
       "title": "Ghost Dog: The Way of the Samurai"
     },
+    "guest-selects-invasion-of-the-body-snatchers-1978": {
+      "first_seen": "2026-12-15",
+      "found_at": "2026-12-15T20:09:43",
+      "title": "Invasion of the Body Snatchers (1978)"
+    },
     "halloween-1978": {
       "first_seen": "2026-09-09",
       "title": "Halloween (1978)"
@@ -507,6 +522,11 @@
     "live-score-nosferatu-1922-w-invincibles-czars": {
       "first_seen": "2026-09-02",
       "title": "Nosferatu (1922)"
+    },
+    "livestream-q-a-artificial": {
+      "first_seen": "2026-12-15",
+      "found_at": "2026-12-15T20:09:43",
+      "title": "Artificial"
     },
     "livestream-q-a-paper-tiger": {
       "first_seen": "2026-10-29",
@@ -1050,6 +1070,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-15T00:04:16",
+  "updated": "2026-12-15T20:09:43",
   "version": 1
 }

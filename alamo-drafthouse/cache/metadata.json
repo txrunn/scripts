@@ -65,6 +65,14 @@
     "v": 2,
     "year": "1987"
   },
+  "artificial": {
+    "checked": "2026-12-15",
+    "tmdb_id": 1492198,
+    "tmdb_title": "Artificial",
+    "trailer": "https://www.youtube.com/watch?v=rDZplZFnbOk",
+    "v": 2,
+    "year": "2026"
+  },
   "avengers-doomsday": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -318,6 +326,14 @@
     "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
     "v": 2,
     "year": "2026"
+  },
+  "elf": {
+    "checked": "2026-12-15",
+    "tmdb_id": 10719,
+    "tmdb_title": "Elf",
+    "trailer": "https://www.youtube.com/watch?v=GA8EcNisRvA",
+    "v": 2,
+    "year": "2003"
   },
   "elsinore": {
     "checked": "2026-11-05",
@@ -685,6 +701,14 @@
     "v": 2,
     "year": "1999"
   },
+  "guest-selects-invasion-of-the-body-snatchers-1978": {
+    "checked": "2026-12-15",
+    "tmdb_id": 11850,
+    "tmdb_title": "Invasion of the Body Snatchers",
+    "trailer": "https://www.youtube.com/watch?v=4FEYUa-Txh0",
+    "v": 2,
+    "year": "1978"
+  },
   "halloween-1978": {
     "checked": "2026-09-09",
     "tmdb_id": 948,
@@ -798,6 +822,14 @@
     "trailer": "https://www.youtube.com/watch?v=34J6KiA_HNo",
     "v": 2,
     "year": "1922"
+  },
+  "livestream-q-a-artificial": {
+    "checked": "2026-12-15",
+    "tmdb_id": 1492198,
+    "tmdb_title": "Artificial",
+    "trailer": "https://www.youtube.com/watch?v=rDZplZFnbOk",
+    "v": 2,
+    "year": "2026"
   },
   "livestream-q-a-paper-tiger": {
     "checked": "2026-10-29",
