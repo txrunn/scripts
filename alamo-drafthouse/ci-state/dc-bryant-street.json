@@ -1031,6 +1031,11 @@
       "first_seen": "2026-08-25",
       "title": "Twilight (2008)"
     },
+    "the-warriors": {
+      "first_seen": "2026-12-18",
+      "found_at": "2026-12-18T17:46:22",
+      "title": "The Warriors"
+    },
     "tokyo-godfathers-subtitled": {
       "first_seen": "2026-11-10",
       "found_at": "2026-11-10T18:19:20",
@@ -1115,6 +1120,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-16T16:43:01",
+  "updated": "2026-12-18T17:46:22",
   "version": 1
 }
