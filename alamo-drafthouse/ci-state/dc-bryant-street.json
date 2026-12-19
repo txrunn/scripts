@@ -553,6 +553,11 @@
       "found_at": "2026-12-15T20:09:43",
       "title": "Artificial"
     },
+    "livestream-q-a-artificial-2": {
+      "first_seen": "2026-12-18",
+      "found_at": "2026-12-18T21:08:22",
+      "title": "Artificial"
+    },
     "livestream-q-a-paper-tiger": {
       "first_seen": "2026-10-29",
       "found_at": "2026-10-29T10:17:23",
@@ -1120,6 +1125,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-18T17:46:22",
+  "updated": "2026-12-18T21:08:22",
   "version": 1
 }
