@@ -636,6 +636,11 @@
       "first_seen": "2026-08-25",
       "title": "Nacho Libre"
     },
+    "national-lampoons-christmas-vacation": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T03:51:50",
+      "title": "National Lampoon's Christmas Vacation"
+    },
     "oasis-dont-look-back-in-anger": {
       "first_seen": "2026-09-09",
       "title": "Oasis: Don't Look Back in Anger"
@@ -796,6 +801,11 @@
       "first_seen": "2026-10-21",
       "found_at": "2026-10-21T14:38:07",
       "title": "Green Room"
+    },
+    "special-event-megalopolis-new-years-day-celebration": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T03:51:50",
+      "title": "Megalopolis"
     },
     "special-event-moulin-rouge-25th-anniversary": {
       "first_seen": "2026-10-30",
@@ -1125,6 +1135,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-18T21:08:22",
+  "updated": "2026-12-22T03:51:50",
   "version": 1
 }

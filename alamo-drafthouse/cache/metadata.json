@@ -1000,6 +1000,14 @@
     "v": 2,
     "year": "2006"
   },
+  "national-lampoons-christmas-vacation": {
+    "checked": "2026-12-22",
+    "tmdb_id": 5825,
+    "tmdb_title": "National Lampoon's Christmas Vacation",
+    "trailer": "https://www.youtube.com/watch?v=tLVd4ipC5Lc",
+    "v": 2,
+    "year": "1989"
+  },
   "oasis-dont-look-back-in-anger": {
     "checked": "2026-09-09",
     "tmdb_id": 1447853,
@@ -1267,6 +1275,14 @@
     "trailer": "https://www.youtube.com/watch?v=Q8XSARX3DQg",
     "v": 2,
     "year": "2016"
+  },
+  "special-event-megalopolis-new-years-day-celebration": {
+    "checked": "2026-12-22",
+    "tmdb_id": 592831,
+    "tmdb_title": "Megalopolis",
+    "trailer": "https://www.youtube.com/watch?v=RU1QyAYa60g",
+    "v": 2,
+    "year": "2024"
   },
   "special-event-moulin-rouge-25th-anniversary": {
     "checked": "2026-10-30",
