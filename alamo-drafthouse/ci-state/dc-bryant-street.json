@@ -1,5 +1,10 @@
 {
   "seen": {
+    "48-hrs": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "48 Hrs."
+    },
     "9-to-5": {
       "first_seen": "2026-10-06",
       "found_at": "2026-10-06T16:19:23",
@@ -42,6 +47,11 @@
       "found_at": "2026-10-28T12:01:09",
       "title": "The Hunger Games: Sunrise on the Reaping"
     },
+    "alien": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Alien"
+    },
     "angel-heart": {
       "first_seen": "2026-08-25",
       "title": "Angel Heart"
@@ -77,6 +87,11 @@
       "found_at": "2026-11-09T13:47:30",
       "title": "Behemoth!"
     },
+    "best-in-show": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Best in Show"
+    },
     "blue-ruin": {
       "first_seen": "2026-12-02",
       "found_at": "2026-12-02T05:50:15",
@@ -106,6 +121,11 @@
     "cars-20th-anniversary": {
       "first_seen": "2026-09-09",
       "title": "Cars: 20th Anniversary"
+    },
+    "casino": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "CASINO"
     },
     "casino-royale": {
       "first_seen": "2026-09-19",
@@ -182,6 +202,11 @@
       "found_at": "2026-10-27T12:37:14",
       "title": "DOUBLE INDEMNITY"
     },
+    "drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Nirvanna The Band The Show The Movie"
+    },
     "dress-up-screening-dune-part-three": {
       "first_seen": "2026-10-20",
       "found_at": "2026-10-20T15:15:47",
@@ -215,6 +240,11 @@
       "first_seen": "2026-11-05",
       "found_at": "2026-11-05T13:44:59",
       "title": "Elsinore"
+    },
+    "epic-sunday-blade-runner-2049": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "EPIC SUNDAY: BLADE RUNNER 2049"
     },
     "epic-sunday-django-unchained": {
       "first_seen": "2026-09-18",
@@ -252,6 +282,11 @@
       "first_seen": "2026-08-25",
       "title": "The Dark Knight Rises"
     },
+    "epic-sunday-the-matrix": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "EPIC SUNDAY: THE MATRIX"
+    },
     "epic-sunday-the-shining": {
       "first_seen": "2026-08-25",
       "title": "The Shining"
@@ -272,6 +307,11 @@
     "everything-everywhere-all-at-once": {
       "first_seen": "2026-09-01",
       "title": "EVERYTHING EVERYWHERE ALL AT ONCE"
+    },
+    "extreme-prejudice": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Extreme Prejudice"
     },
     "face-off": {
       "first_seen": "2026-12-16",
@@ -330,6 +370,11 @@
       "found_at": "2026-12-02T05:50:15",
       "title": "Meet Me in St. Louis"
     },
+    "film-club-michael-clayton": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "FILM CLUB: MICHAEL CLAYTON"
+    },
     "film-club-network": {
       "first_seen": "2026-08-25",
       "title": "Network"
@@ -342,6 +387,11 @@
       "first_seen": "2026-09-23",
       "found_at": "2026-09-23T18:16:41",
       "title": "Scooby-Doo on Zombie Island"
+    },
+    "film-club-solaris": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "FILM CLUB: SOLARIS"
     },
     "film-club-strangers-on-a-train-75th-anniversary": {
       "first_seen": "2026-10-30",
@@ -404,6 +454,11 @@
       "found_at": "2026-10-20T15:15:47",
       "title": "Scooby-Doo on Zombie Island"
     },
+    "free-victory-screening-tales-from-the-crypt-marathon": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Tales From the Crypt Marathon"
+    },
     "gattaca": {
       "first_seen": "2026-12-16",
       "found_at": "2026-12-16T16:43:01",
@@ -463,6 +518,11 @@
       "first_seen": "2026-09-09",
       "title": "Halloween (1978)"
     },
+    "hard-times": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Hard Times"
+    },
     "harry-potter-and-the-sorcerers-stone": {
       "first_seen": "2026-08-25",
       "title": "HARRY POTTER AND THE SORCERER'S STONE"
@@ -498,6 +558,11 @@
     "insidious-out-of-the-further": {
       "first_seen": "2026-08-25",
       "title": "Insidious: Out of the Further"
+    },
+    "johnny-handsome": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Johnny Handsome"
     },
     "jumanji-open-world": {
       "first_seen": "2026-11-30",
@@ -593,6 +658,11 @@
     "mothra-vs-godzilla": {
       "first_seen": "2026-08-25",
       "title": "Mothra vs. Godzilla"
+    },
+    "movie-party-clue": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Clue"
     },
     "movie-party-dr-seuss-how-the-grinch-stole-christmas-2000": {
       "first_seen": "2026-10-27",
@@ -747,6 +817,11 @@
       "first_seen": "2026-08-25",
       "title": "Rear Window"
     },
+    "red-heat": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Red Heat"
+    },
     "repo-the-genetic-opera": {
       "first_seen": "2026-09-09",
       "title": "Repo! The Genetic Opera"
@@ -768,6 +843,11 @@
     "sad-girl-cinema-club-a-tale-of-two-sisters": {
       "first_seen": "2026-09-19",
       "title": "A Tale of Two Sisters"
+    },
+    "sad-girl-cinema-club-anna-karenina-2012": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Anna Karenina (2012)"
     },
     "sad-girl-cinema-club-eves-bayou": {
       "first_seen": "2026-12-16",
@@ -797,6 +877,36 @@
       "found_at": "2026-09-29T20:26:50",
       "title": "Buddy (2026)"
     },
+    "society": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Society"
+    },
+    "southern-comfort": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Southern Comfort"
+    },
+    "special-event-2001-a-space-odyssey-epic-sunday-screening": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "EPIC SUNDAY: 2001: A SPACE ODYSSEY"
+    },
+    "special-event-blade-runner-the-final-cut-epic-sunday-screening": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "EPIC SUNDAY: BLADE RUNNER: THE FINAL CUT"
+    },
+    "special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Cowboy Bebop: The Movie (Dubbed)"
+    },
+    "special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-4k": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Cowboy Bebop: The Movie (Subtitled)"
+    },
     "special-event-green-room-10th-anniversary": {
       "first_seen": "2026-10-21",
       "found_at": "2026-10-21T14:38:07",
@@ -811,6 +921,11 @@
       "first_seen": "2026-10-30",
       "found_at": "2026-10-30T14:37:20",
       "title": "Moulin Rouge!"
+    },
+    "special-event-mystery-voyage-january-2027": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Mystery Voyage"
     },
     "special-event-princess-mononoke-dubbed-studio-ghibli-fest-2026": {
       "first_seen": "2026-09-05",
@@ -871,9 +986,19 @@
       "first_seen": "2026-08-25",
       "title": "Star Trek: The Genesis Trilogy"
     },
+    "steel-magnolias": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Steel Magnolias"
+    },
     "street-fighter-2026": {
       "first_seen": "2026-09-21",
       "title": "Street Fighter (2026)"
+    },
+    "streets-of-fire": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Streets of Fire"
     },
     "swingers": {
       "first_seen": "2026-10-26",
@@ -904,6 +1029,11 @@
     "terror-tuesday-michael-manns-manhunter-the-final-cut": {
       "first_seen": "2026-08-25",
       "title": "Michael Mann's Manhunter: The Final Cut"
+    },
+    "terror-tuesday-pulse-2001": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Pulse (2001)"
     },
     "terror-tuesday-the-faculty": {
       "first_seen": "2026-08-25",
@@ -964,6 +1094,11 @@
       "first_seen": "2026-08-25",
       "title": "The Fast and the Furious: 25th Anniversary"
     },
+    "the-getaway-1972": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "The Getaway (1972)"
+    },
     "the-history-of-concrete": {
       "first_seen": "2026-09-23",
       "title": "The History of Concrete"
@@ -978,6 +1113,11 @@
       "found_at": "2026-10-28T12:01:09",
       "title": "The Hunger Games: Sunrise on the Reaping"
     },
+    "the-irishman": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "THE IRISHMAN"
+    },
     "the-irregular-at-magic-high-school-the-movie-dubbed": {
       "first_seen": "2026-10-26",
       "found_at": "2026-10-26T15:18:17",
@@ -987,6 +1127,11 @@
       "first_seen": "2026-10-26",
       "found_at": "2026-10-26T15:18:17",
       "title": "The Irregular at Magic High School the Movie (Subtitled)"
+    },
+    "the-long-riders": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "The Long Riders"
     },
     "the-lost-boys": {
       "first_seen": "2026-09-09",
@@ -1069,6 +1214,11 @@
       "first_seen": "2026-08-25",
       "title": "Toxic: A Fairy Tale for Grown-Ups"
     },
+    "trespass": {
+      "first_seen": "2026-12-22",
+      "found_at": "2026-12-22T16:56:29",
+      "title": "Trespass (1992)"
+    },
     "trick-or-treat-1986": {
       "first_seen": "2026-09-09",
       "title": "Trick or Treat (1986)"
@@ -1135,6 +1285,6 @@
       "title": "Your Mother Your Mother Your Mother"
     }
   },
-  "updated": "2026-12-22T03:51:50",
+  "updated": "2026-12-22T16:56:29",
   "version": 1
 }

@@ -1,4 +1,12 @@
 {
+  "48-hrs": {
+    "checked": "2026-12-22",
+    "tmdb_id": 150,
+    "tmdb_title": "48 Hrs.",
+    "trailer": "https://www.youtube.com/watch?v=24XiqMIC6q8",
+    "v": 2,
+    "year": "1982"
+  },
   "9-to-5": {
     "checked": "2026-10-06",
     "tmdb_id": 1146419,
@@ -55,6 +63,14 @@
     "trailer": "https://www.youtube.com/watch?v=fS35YSjopjE",
     "v": 2,
     "year": "2026"
+  },
+  "alien": {
+    "checked": "2026-12-22",
+    "tmdb_id": 348,
+    "tmdb_title": "Alien",
+    "trailer": "https://www.youtube.com/watch?v=L2VWfWC-wI4",
+    "v": 2,
+    "year": "1979"
   },
   "angel-heart": {
     "checked": "2026-09-09",
@@ -120,6 +136,14 @@
     "v": 2,
     "year": "2026"
   },
+  "best-in-show": {
+    "checked": "2026-12-22",
+    "tmdb_id": 13785,
+    "tmdb_title": "Best in Show",
+    "trailer": "https://www.youtube.com/watch?v=w7H9fsREWdg",
+    "v": 2,
+    "year": "2000"
+  },
   "blue-ruin": {
     "checked": "2026-12-02",
     "tmdb_id": 188166,
@@ -165,6 +189,14 @@
     "checked": "2026-09-09",
     "tmdb_id": null,
     "v": 2
+  },
+  "casino": {
+    "checked": "2026-12-22",
+    "tmdb_id": 524,
+    "tmdb_title": "Casino",
+    "trailer": "https://www.youtube.com/watch?v=zFUKn_75m1o",
+    "v": 2,
+    "year": "1995"
   },
   "casino-royale": {
     "checked": "2026-09-19",
@@ -294,6 +326,14 @@
     "v": 2,
     "year": "1944"
   },
+  "drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track": {
+    "checked": "2026-12-22",
+    "tmdb_id": 1154538,
+    "tmdb_title": "Nirvanna the Band the Show the Movie",
+    "trailer": "https://www.youtube.com/watch?v=y2K9ccMREOI",
+    "v": 2,
+    "year": "2026"
+  },
   "dress-up-screening-dune-part-three": {
     "checked": "2026-10-20",
     "tmdb_id": 1170608,
@@ -350,6 +390,11 @@
     "trailer": "https://www.youtube.com/watch?v=SzopCeFAWF0",
     "v": 2,
     "year": "2026"
+  },
+  "epic-sunday-blade-runner-2049": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
   },
   "epic-sunday-django-unchained": {
     "checked": "2026-09-18",
@@ -412,6 +457,11 @@
     "v": 2,
     "year": "2012"
   },
+  "epic-sunday-the-matrix": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
+  },
   "epic-sunday-the-shining": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
@@ -454,6 +504,14 @@
     "trailer": "https://www.youtube.com/watch?v=wxN1T1uxQ2g",
     "v": 2,
     "year": "2022"
+  },
+  "extreme-prejudice": {
+    "checked": "2026-12-22",
+    "tmdb_id": 20287,
+    "tmdb_title": "Extreme Prejudice",
+    "trailer": "https://www.youtube.com/watch?v=U1lJxpLK068",
+    "v": 2,
+    "year": "1987"
   },
   "face-off": {
     "checked": "2026-12-16",
@@ -549,6 +607,11 @@
     "v": 2,
     "year": "1944"
   },
+  "film-club-michael-clayton": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
+  },
   "film-club-network": {
     "checked": "2026-09-09",
     "poster": "https://image.tmdb.org/t/p/w342/qZomlHsaALUtkFeMDwdYmwS2Pbo.jpg",
@@ -565,6 +628,11 @@
     "trailer": "https://www.youtube.com/watch?v=pxOxUpWE2n8",
     "v": 2,
     "year": "1998"
+  },
+  "film-club-solaris": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
   },
   "film-club-strangers-on-a-train-75th-anniversary": {
     "checked": "2026-10-30",
@@ -655,6 +723,11 @@
     "trailer": "https://www.youtube.com/watch?v=pxOxUpWE2n8",
     "v": 2,
     "year": "1998"
+  },
+  "free-victory-screening-tales-from-the-crypt-marathon": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
   },
   "gattaca": {
     "checked": "2026-12-16",
@@ -749,6 +822,14 @@
     "v": 2,
     "year": "1978"
   },
+  "hard-times": {
+    "checked": "2026-12-22",
+    "tmdb_id": 22094,
+    "tmdb_title": "Hard Times",
+    "trailer": "https://www.youtube.com/watch?v=Q3yN9U5aPrI",
+    "v": 2,
+    "year": "1975"
+  },
   "henry-fool": {
     "checked": "2026-12-16",
     "tmdb_id": 37410,
@@ -797,6 +878,14 @@
     "trailer": "https://www.youtube.com/watch?v=aej2y_BBBFs",
     "v": 2,
     "year": "2026"
+  },
+  "johnny-handsome": {
+    "checked": "2026-12-22",
+    "tmdb_id": 505,
+    "tmdb_title": "Johnny Handsome",
+    "trailer": "https://www.youtube.com/watch?v=8Nq5er9hq9g",
+    "v": 2,
+    "year": "1989"
   },
   "jumanji-open-world": {
     "checked": "2026-11-30",
@@ -937,6 +1026,14 @@
     "trailer": "https://www.youtube.com/watch?v=Rq9eM4ZXRgs",
     "v": 2,
     "year": "2000"
+  },
+  "movie-party-clue": {
+    "checked": "2026-12-22",
+    "tmdb_id": 15196,
+    "tmdb_title": "Clue",
+    "trailer": "https://www.youtube.com/watch?v=KEXdWfsKZ1k",
+    "v": 2,
+    "year": "1985"
   },
   "movie-party-dr-seuss-how-the-grinch-stole-christmas-2000": {
     "checked": "2026-10-27",
@@ -1181,6 +1278,14 @@
     "v": 2,
     "year": "2026"
   },
+  "red-heat": {
+    "checked": "2026-12-22",
+    "tmdb_id": 9604,
+    "tmdb_title": "Red Heat",
+    "trailer": "https://www.youtube.com/watch?v=wX_UeU9loXk",
+    "v": 2,
+    "year": "1988"
+  },
   "repo-the-genetic-opera": {
     "checked": "2026-09-09",
     "tmdb_id": 14353,
@@ -1218,6 +1323,14 @@
     "trailer": "https://www.youtube.com/watch?v=anF5XiN8QY8",
     "v": 2,
     "year": "2003"
+  },
+  "sad-girl-cinema-club-anna-karenina-2012": {
+    "checked": "2026-12-22",
+    "tmdb_id": 96724,
+    "tmdb_title": "Anna Karenina",
+    "trailer": "https://www.youtube.com/watch?v=RxtsC_LZ9eI",
+    "v": 2,
+    "year": "2012"
   },
   "sad-girl-cinema-club-eves-bayou": {
     "checked": "2026-12-16",
@@ -1268,6 +1381,48 @@
     "v": 2,
     "year": "2026"
   },
+  "society": {
+    "checked": "2026-12-22",
+    "tmdb_id": 1719876,
+    "tmdb_title": "Society",
+    "trailer": null,
+    "v": 2,
+    "year": "1973"
+  },
+  "southern-comfort": {
+    "checked": "2026-12-22",
+    "tmdb_id": 55852,
+    "tmdb_title": "Southern Comfort",
+    "trailer": "https://www.youtube.com/watch?v=OiECHzHG82k",
+    "v": 2,
+    "year": "2001"
+  },
+  "special-event-2001-a-space-odyssey-epic-sunday-screening": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
+  },
+  "special-event-blade-runner-the-final-cut-epic-sunday-screening": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
+  },
+  "special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k": {
+    "checked": "2026-12-22",
+    "tmdb_id": 11299,
+    "tmdb_title": "Cowboy Bebop: The Movie",
+    "trailer": "https://www.youtube.com/watch?v=DX9rKumF5Ao",
+    "v": 2,
+    "year": "2001"
+  },
+  "special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-4k": {
+    "checked": "2026-12-22",
+    "tmdb_id": 11299,
+    "tmdb_title": "Cowboy Bebop: The Movie",
+    "trailer": "https://www.youtube.com/watch?v=DX9rKumF5Ao",
+    "v": 2,
+    "year": "2001"
+  },
   "special-event-green-room-10th-anniversary": {
     "checked": "2026-10-21",
     "tmdb_id": 313922,
@@ -1291,6 +1446,11 @@
     "trailer": "https://www.youtube.com/watch?v=2PpgPxjzbkA",
     "v": 2,
     "year": "2001"
+  },
+  "special-event-mystery-voyage-january-2027": {
+    "checked": "2026-12-22",
+    "tmdb_id": null,
+    "v": 2
   },
   "special-event-princess-mononoke-dubbed-studio-ghibli-fest-2026": {
     "checked": "2026-09-09",
@@ -1370,6 +1530,14 @@
     "v": 2,
     "year": "2001"
   },
+  "steel-magnolias": {
+    "checked": "2026-12-22",
+    "tmdb_id": 10860,
+    "tmdb_title": "Steel Magnolias",
+    "trailer": "https://www.youtube.com/watch?v=d8nojAKKijA",
+    "v": 2,
+    "year": "1989"
+  },
   "street-fighter-2026": {
     "checked": "2026-09-21",
     "tmdb_id": 1153576,
@@ -1377,6 +1545,14 @@
     "trailer": "https://www.youtube.com/watch?v=Xt4X4FvXk2A",
     "v": 2,
     "year": "2026"
+  },
+  "streets-of-fire": {
+    "checked": "2026-12-22",
+    "tmdb_id": 14746,
+    "tmdb_title": "Streets of Fire",
+    "trailer": "https://www.youtube.com/watch?v=oJGo2rvfSuA",
+    "v": 2,
+    "year": "1984"
   },
   "swingers": {
     "checked": "2026-10-26",
@@ -1424,6 +1600,14 @@
     "checked": "2026-09-09",
     "tmdb_id": null,
     "v": 2
+  },
+  "terror-tuesday-pulse-2001": {
+    "checked": "2026-12-22",
+    "tmdb_id": 27324,
+    "tmdb_title": "Pulse",
+    "trailer": "https://www.youtube.com/watch?v=d3HhF5wbq8E",
+    "v": 2,
+    "year": "2001"
   },
   "the-angry-birds-movie-3": {
     "checked": "2026-12-15",
@@ -1504,6 +1688,14 @@
     "v": 2,
     "year": "2008"
   },
+  "the-getaway-1972": {
+    "checked": "2026-12-22",
+    "tmdb_id": 5916,
+    "tmdb_title": "The Getaway",
+    "trailer": "https://www.youtube.com/watch?v=-A8UaQA7VZ8",
+    "v": 2,
+    "year": "1972"
+  },
   "the-history-of-concrete": {
     "checked": "2026-09-23",
     "tmdb_id": 1596296,
@@ -1525,6 +1717,14 @@
     "v": 2,
     "year": "2026"
   },
+  "the-irishman": {
+    "checked": "2026-12-22",
+    "tmdb_id": 398978,
+    "tmdb_title": "The Irishman",
+    "trailer": "https://www.youtube.com/watch?v=WHXxVmeGQUc",
+    "v": 2,
+    "year": "2019"
+  },
   "the-irregular-at-magic-high-school-the-movie-dubbed": {
     "checked": "2026-10-26",
     "tmdb_id": null,
@@ -1534,6 +1734,14 @@
     "checked": "2026-10-26",
     "tmdb_id": null,
     "v": 2
+  },
+  "the-long-riders": {
+    "checked": "2026-12-22",
+    "tmdb_id": 14729,
+    "tmdb_title": "The Long Riders",
+    "trailer": "https://www.youtube.com/watch?v=x-iV2P0eP-M",
+    "v": 2,
+    "year": "1980"
   },
   "the-lost-boys": {
     "checked": "2026-09-09",
@@ -1668,6 +1876,14 @@
     "checked": "2026-10-26",
     "tmdb_id": null,
     "v": 2
+  },
+  "trespass": {
+    "checked": "2026-12-22",
+    "tmdb_id": 22004,
+    "tmdb_title": "Trespass",
+    "trailer": "https://www.youtube.com/watch?v=3KZbRGE7-4c",
+    "v": 2,
+    "year": "1992"
   },
   "trick-or-treat-1986": {
     "checked": "2026-09-09",
