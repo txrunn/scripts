@@ -399,6 +399,14 @@
     "v": 2,
     "year": "2026"
   },
+  "epic-sunday-alien": {
+    "checked": "2026-12-29",
+    "tmdb_id": 348,
+    "tmdb_title": "Alien",
+    "trailer": "https://www.youtube.com/watch?v=L2VWfWC-wI4",
+    "v": 2,
+    "year": "1979"
+  },
   "epic-sunday-blade-runner-2049": {
     "checked": "2026-12-22",
     "tmdb_id": null,
@@ -446,6 +454,14 @@
     "trailer": "https://www.youtube.com/watch?v=-SzkFgEqB6Y",
     "v": 2,
     "year": "2011"
+  },
+  "epic-sunday-stalker": {
+    "checked": "2026-12-29",
+    "tmdb_id": 1398,
+    "tmdb_title": "Stalker",
+    "trailer": "https://www.youtube.com/watch?v=JCuwthnCRpg",
+    "v": 2,
+    "year": "1979"
   },
   "epic-sunday-tenet": {
     "checked": "2026-09-09",
@@ -589,6 +605,14 @@
     "v": 2,
     "year": "2000"
   },
+  "film-club-chicago-25th-anniversary": {
+    "checked": "2026-12-29",
+    "tmdb_id": 1574,
+    "tmdb_title": "Chicago",
+    "trailer": "https://www.youtube.com/watch?v=YwXWryx-oJ0",
+    "v": 2,
+    "year": "2002"
+  },
   "film-club-event-horizon": {
     "checked": "2026-09-09",
     "tmdb_id": null,
@@ -666,6 +690,14 @@
     "trailer": "https://www.youtube.com/watch?v=n-K49CUaeto",
     "v": 2,
     "year": "1946"
+  },
+  "film-club-the-driver": {
+    "checked": "2026-12-29",
+    "tmdb_id": 2153,
+    "tmdb_title": "The Driver",
+    "trailer": "https://www.youtube.com/watch?v=K9HIFF8_26M",
+    "v": 2,
+    "year": "1978"
   },
   "film-club-the-holdovers": {
     "checked": "2026-11-24",
@@ -789,6 +821,22 @@
     "trailer": null,
     "v": 2,
     "year": "1973"
+  },
+  "goodfellas": {
+    "checked": "2026-12-29",
+    "tmdb_id": 769,
+    "tmdb_title": "GoodFellas",
+    "trailer": "https://www.youtube.com/watch?v=qWhS8Pjf-9c",
+    "v": 2,
+    "year": "1990"
+  },
+  "gravity": {
+    "checked": "2026-12-29",
+    "tmdb_id": 49047,
+    "tmdb_title": "Gravity",
+    "trailer": "https://www.youtube.com/watch?v=ufsrgE0BYf0",
+    "v": 2,
+    "year": "2013"
   },
   "green-room": {
     "checked": "2026-12-02",
@@ -1430,6 +1478,14 @@
     "trailer": "https://www.youtube.com/watch?v=DX9rKumF5Ao",
     "v": 2,
     "year": "2001"
+  },
+  "special-event-dark-city-directors-cut": {
+    "checked": "2026-12-29",
+    "tmdb_id": 2666,
+    "tmdb_title": "Dark City",
+    "trailer": "https://www.youtube.com/watch?v=ZZKKJzWjas4",
+    "v": 2,
+    "year": "1998"
   },
   "special-event-green-room-10th-anniversary": {
     "checked": "2026-10-21",
