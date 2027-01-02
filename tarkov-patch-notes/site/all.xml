@@ -5,9 +5,22 @@
 <link>https://www.escapefromtarkov.com/news</link>
 <description>Every official Escape from Tarkov announcement, patch notes included.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 22:31:49 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 13:47:28 +0000</lastBuildDate>
 <ttl>5</ttl>
 <atom:link href="https://txrunn.github.io/scripts/tarkov/all.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Глава Battlestate Games пообещал не закрывать Single Player Tarkov и допустил появление официальной поддержки модов</title>
+<link>https://store.steampowered.com/news/app/3932890/view/1852363463788001</link>
+<guid isPermaLink="false">steam:1852363463788001</guid>
+<pubDate>Sat, 02 Jan 2027 13:47:28 +0000</pubDate>
+<source url="https://store.steampowered.com/news/app/3932890/view/1852363463788001">Steam</source>
+<description><![CDATA[<img src="https://i.playground.ru/e/5ptDr217_moaW5EssDpE9A.png"/>
+              <br />
+                                                                                <p>Глава Battlestate Games Никита Буянов прокомментировал ситуацию вокруг Single Player Tushonka - проекта, ранее известного как Single Player Tarkov. После получения юридического требования от разработчиков Escape from Tarkov команда SPT объявила о прекращении дальнейшей разработки, закрытии репозиториев и платформы для модификаций. Однако теперь Буянов заявил, что Battlestate Games не хочет подавлять сообщество моддеров, а действия против проекта будут отложены.</p>                                                        <p>По словам Буянова, компания уважает техническое творчество и создание модификаций, но недовольна тем, как команда SPT использовала материалы Escape from Tarkov. Он считает, что разбор игры и её изменение без разрешения обесценивают многолетнюю работу разработчиков. При этом глава Battlestate подчеркнул, что компания не хочет портить отношения с сообществом и предлагает попытаться найти совместное решение.</p>                                                        <p>Более того, Буянов пообещал, что в будущем Escape from Tarkov получит официальную поддержку модификаций. Конкретных сроков и подробностей реализации он не назвал.</p>                                                        <p>Ранее Battlestate Games направила авторам Single Player Tushonka требование прекратить работу над проектом. Команда SPT после этого сообщила о планах закрыть связанные с ним ресурсы и отказаться от дальнейшего развития. Теперь же заявление Буянова указывает на то, что окончательное решение по ситуации пока отложено.</p>]]></description>
+<content:encoded><![CDATA[<img src="https://i.playground.ru/e/5ptDr217_moaW5EssDpE9A.png"/>
+              <br />
+                                                                                <p>Глава Battlestate Games Никита Буянов прокомментировал ситуацию вокруг Single Player Tushonka - проекта, ранее известного как Single Player Tarkov. После получения юридического требования от разработчиков Escape from Tarkov команда SPT объявила о прекращении дальнейшей разработки, закрытии репозиториев и платформы для модификаций. Однако теперь Буянов заявил, что Battlestate Games не хочет подавлять сообщество моддеров, а действия против проекта будут отложены.</p>                                                        <p>По словам Буянова, компания уважает техническое творчество и создание модификаций, но недовольна тем, как команда SPT использовала материалы Escape from Tarkov. Он считает, что разбор игры и её изменение без разрешения обесценивают многолетнюю работу разработчиков. При этом глава Battlestate подчеркнул, что компания не хочет портить отношения с сообществом и предлагает попытаться найти совместное решение.</p>                                                        <p>Более того, Буянов пообещал, что в будущем Escape from Tarkov получит официальную поддержку модификаций. Конкретных сроков и подробностей реализации он не назвал.</p>                                                        <p>Ранее Battlestate Games направила авторам Single Player Tushonka требование прекратить работу над проектом. Команда SPT после этого сообщила о планах закрыть связанные с ним ресурсы и отказаться от дальнейшего развития. Теперь же заявление Буянова указывает на то, что окончательное решение по ситуации пока отложено.</p>]]></content:encoded>
+</item>
 <item>
 <title>Авторы Escape from Tarkov добились закрытия проекта Single Player Tarkov после нового судебного уведомления</title>
 <link>https://store.steampowered.com/news/app/3932890/view/1852363463786410</link>
@@ -2933,15 +2946,6 @@ Your work can become not only a source of pride, but also an inspiration for oth
 <source url="https://store.steampowered.com/news/app/3932890/view/1819386365086378">Steam</source>
 <description><![CDATA[<p><p><img src="https://clan.cloudflare.steamstatic.com/images/45781996/6a3b799cb3636a3d32e042c9a223e0c6654d80bf.png" /></p></p><p>Balancing changes in Escape from Tarkov:</p><ul><li> The cost of various items in <strong>Ref</strong> assortment has been adjusted. </li></ul>]]></description>
 <content:encoded><![CDATA[<p><p><img src="https://clan.cloudflare.steamstatic.com/images/45781996/6a3b799cb3636a3d32e042c9a223e0c6654d80bf.png" /></p></p><p>Balancing changes in Escape from Tarkov:</p><ul><li> The cost of various items in <strong>Ref</strong> assortment has been adjusted. </li></ul>]]></content:encoded>
-</item>
-<item>
-<title>1 000 000+ sold since 1.0 release</title>
-<link>https://store.steampowered.com/news/app/3932890/view/1818752592133574</link>
-<guid isPermaLink="false">steam:1818752592133574</guid>
-<pubDate>Mon, 15 Dec 2025 17:32:51 +0000</pubDate>
-<source url="https://store.steampowered.com/news/app/3932890/view/1818752592133574">Steam</source>
-<description><![CDATA[<p><p><img src="https://clan.cloudflare.steamstatic.com/images/45781996/d3e029bbf4a13d6adfbee05280e64df470ddab5a.jpg" /></p></p><p>Since its release, Escape from Tarkov has sold over one million copies.</p><p>In the first month alone, players spent a total of 135,000,000 hours (or 15,410 years) in the Norvinsk region. This is equivalent to over 200 million full Customs raids, had each lasted until the final minute of the timer.</p><p>To date, more than 500 PMCs have successfully escaped from Tarkov and reached one of the game endings.</p><p>To celebrate this milestone, we have prepared a special promo code for all players:</p><p><strong>ONEMILLIONPLUS</strong></p>]]></description>
-<content:encoded><![CDATA[<p><p><img src="https://clan.cloudflare.steamstatic.com/images/45781996/d3e029bbf4a13d6adfbee05280e64df470ddab5a.jpg" /></p></p><p>Since its release, Escape from Tarkov has sold over one million copies.</p><p>In the first month alone, players spent a total of 135,000,000 hours (or 15,410 years) in the Norvinsk region. This is equivalent to over 200 million full Customs raids, had each lasted until the final minute of the timer.</p><p>To date, more than 500 PMCs have successfully escaped from Tarkov and reached one of the game endings.</p><p>To celebrate this milestone, we have prepared a special promo code for all players:</p><p><strong>ONEMILLIONPLUS</strong></p>]]></content:encoded>
 </item>
 <item>
 <title>Patch 1.0.0.5</title>
