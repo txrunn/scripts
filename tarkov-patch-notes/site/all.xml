@@ -5,9 +5,22 @@
 <link>https://www.escapefromtarkov.com/news</link>
 <description>Every official Escape from Tarkov announcement, patch notes included.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:31:49 +0000</lastBuildDate>
 <ttl>5</ttl>
 <atom:link href="https://txrunn.github.io/scripts/tarkov/all.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Авторы Escape from Tarkov добились закрытия проекта Single Player Tarkov после нового судебного уведомления</title>
+<link>https://store.steampowered.com/news/app/3932890/view/1852363463786410</link>
+<guid isPermaLink="false">steam:1852363463786410</guid>
+<pubDate>Fri, 01 Jan 2027 22:31:49 +0000</pubDate>
+<source url="https://store.steampowered.com/news/app/3932890/view/1852363463786410">Steam</source>
+<description><![CDATA[<img src="https://i.playground.ru/e/9sf19sXTMZv0w7uhjUnR8w.png"/>
+              <br />
+                                                                                <p>Battlestate Games направила авторам Single Player Tarkov (SPT) новое юридическое требование о прекращении деятельности, после которого команда объявила о закрытии сайтов проекта. Площадки sp-mod и sp-tushonka перестанут работать 14 января 2027 года.</p>                                                        <p>Это уже не первая попытка разработчиков Escape from Tarkov остановить деятельность модификации. В августе 2026 года SPT получила юридическое уведомление из-за использования названия Tarkov в брендинге и материалах проекта. Тогда были закрыты некоторые домены, репозитории и элементы инфраструктуры, однако команда продолжила работу под названием Single Player Tushonka.</p>                                                        <p>Теперь авторы сообщили в Discord, что получили новое требование от Battlestate Games. По их словам, борьба с выдвинутыми претензиями потребовала бы слишком больших финансовых затрат и усилий, поэтому они решили закрыть связанные с проектом сайты.</p>                                                        <p>Команда также обратилась к сообществу с просьбой вежливо рассказать Battlestate Games в социальных сетях, что для них значил SPT. При этом ограничения на доступ к веб-версии Forge и её API будут ужесточены, чтобы защитить пользовательский контент от копирования сторонними ресурсами.</p>                                                        <p>Закрытие сайтов не означает, что уже установленные версии SPT перестанут запускаться. Пользователи смогут продолжить играть, однако команда больше не будет выпускать обновления, а площадки с модификациями и инструментами проекта будут закрыты.</p>]]></description>
+<content:encoded><![CDATA[<img src="https://i.playground.ru/e/9sf19sXTMZv0w7uhjUnR8w.png"/>
+              <br />
+                                                                                <p>Battlestate Games направила авторам Single Player Tarkov (SPT) новое юридическое требование о прекращении деятельности, после которого команда объявила о закрытии сайтов проекта. Площадки sp-mod и sp-tushonka перестанут работать 14 января 2027 года.</p>                                                        <p>Это уже не первая попытка разработчиков Escape from Tarkov остановить деятельность модификации. В августе 2026 года SPT получила юридическое уведомление из-за использования названия Tarkov в брендинге и материалах проекта. Тогда были закрыты некоторые домены, репозитории и элементы инфраструктуры, однако команда продолжила работу под названием Single Player Tushonka.</p>                                                        <p>Теперь авторы сообщили в Discord, что получили новое требование от Battlestate Games. По их словам, борьба с выдвинутыми претензиями потребовала бы слишком больших финансовых затрат и усилий, поэтому они решили закрыть связанные с проектом сайты.</p>                                                        <p>Команда также обратилась к сообществу с просьбой вежливо рассказать Battlestate Games в социальных сетях, что для них значил SPT. При этом ограничения на доступ к веб-версии Forge и её API будут ужесточены, чтобы защитить пользовательский контент от копирования сторонними ресурсами.</p>                                                        <p>Закрытие сайтов не означает, что уже установленные версии SPT перестанут запускаться. Пользователи смогут продолжить играть, однако команда больше не будет выпускать обновления, а площадки с модификациями и инструментами проекта будут закрыты.</p>]]></content:encoded>
+</item>
 <item>
 <title>Steam Global Top Sellers for week of 22 Dec — 29 December 2026</title>
 <link>https://store.steampowered.com/news/app/3932890/view/1852363463774883</link>
@@ -7365,185 +7378,6 @@ Your work can become not only a source of pride, but also an inspiration for oth
 <li>Adjusted the volume of container searching, equipment, weapon switching, as well as crouched movement with minimum speed;</li>
 <li>Fixed the noise in the ambient sounds on Woods;</li>
 <li>Fixed the display of the sorting table button for different monitor aspect ratios.</li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>Patch 0.14.5.0</title>
-<link>https://www.escapefromtarkov.com/news/id/286</link>
-<guid isPermaLink="false">eft:286</guid>
-<pubDate>Wed, 03 Apr 2024 06:59:00 +0000</pubDate>
-<source url="https://www.escapefromtarkov.com/news/id/286">escapefromtarkov.com</source>
-<description><![CDATA[<p>We present the Escape from Tarkov 0.14.5.0 patch notes.</p>
-<h4>List of changes</h4>
-<h1>Started the first iteration of the seasons system:</h1>
-<ul>
-<li>The season change implies a change in the visual part of the locations, ambient sound, and weather effects;</li>
-<li>Early spring will be available in this update;</li>
-<li>Other seasons corresponding to the calendar seasons will be added in future updates.</li>
-</ul>
-<h1>Added the BTR-82A to Woods, traveling between different stop points:</h1>
-<ul style="list-style-type: square;">
-<li>Scav Bunker;</li>
-<li>Sunken Village;</li>
-<li>Old Sawmill;</li>
-<li>Sawmill;</li>
-<li>USEC Checkpoint;</li>
-<li>Emercom Base;</li>
-<li>Junction.</li>
-</ul>
-<ul style="list-style-type: disc;">
-<li>Added a detailed suspension system to the BTR for more realistic rough terrain movement;</li>
-<li>Opened the gates at the Northern and Southern UN Roadblock exits to allow the BTR to drive outside the location. These exits are under sniper fire beyond the gates.</li>
-</ul>
-<h1>Updated the matching system for Ground Zero:</h1>
-<p>The system divides players into beginners (up to level 20 inclusive) and experienced players (level 21 and above), matchmaking for these groups will be separate:</p>
-<ul style="list-style-type: disc;">
-<li>Ground Zero will be available to all players without level restrictions;</li>
-<li>For experienced players, there will be a modified version of Ground Zero with:
-<ul>
-<li>Increased difficulty of Scavs;</li>
-<li>Chance to find rare loot;</li>
-<li>Possibility of an Airdrop plane appearing, as well as the option to call in an Airdrop with a red flare;</li>
-<li>Possibility of Scav Boss Kollontay appearing;</li>
-</ul>
-</li>
-<li>If there is at least one player in the group with a level higher than 20, all players will receive a warning for selecting Ground Zero for experienced players;</li>
-<li>When playing as a Scav, the matching is independent of the player's level;</li>
-<li>In co-op practice mode, access to Ground Zero is also independent of the player's level;</li>
-<li>Quests "First in Line", "Shooting Cans", "Luxurious Life", "Burning Rubber" and "Saving the Mole" will no longer fail after the player reaches level 20;</li>
-<li>Added Ground Zero objectives for the following quests: "A Shooter Born in Heaven", "The Guide", "Peacekeeping Mission", "The Survivalist Path - Eagle-Owl", "Escort", "Slaughterhouse" and "Information Source";</li>
-<li>Added daily and weekly tasks for Ground Zero.</li>
-</ul>
-<h1>Adjusted the sound system:</h1>
-<ul style="list-style-type: disc;">
-<li>Updated the ambient sound to match the current season in the game;</li>
-<li>Wind volume now depends on its strength in the raid;</li>
-<li>Updated the indoor rain ambient;</li>
-<li>Added smoother transitions between day and night ambient;</li>
-<li>Added smoother transitions between indoor and outdoor ambient;</li>
-<li>Improved the audibility through door and window openings;</li>
-<li>Added the external sound suppression while inside the BTR.</li>
-</ul>
-<h1>UI improvements:</h1>
-<ul style="list-style-type: disc;">
-<li>Added the damage and penetration stats to the ammo inspector screen. When hovering over the penetration sat, you can see the penetration chance against certain armor classes;</li>
-<li>Improved the Skills menu interface:
-<ul>
-<li>Added descriptions to skill leveling methods;</li>
-<li>Numerical values of bonuses are now displayed in tenths;</li>
-<li>Added a green skill progress bar, displaying how many skill points you have gained during the raid.</li>
-</ul>
-</li>
-<li>Added the ability to view a player's profile via their dogtag and on the lobby screen;</li>
-<li>Added the ability to report a player on their profile page;</li>
-<li>Added a button for the dogtag bonuses information in the Hall of Fame zone.</li>
-</ul>
-<h1>Other changes:</h1>
-<ul style="list-style-type: disc;">
-<li>Optimized the algorithm of searching for cover for AI;</li>
-<li>Changed the lighting inside the ULTRA mall on Interchange;</li>
-<li>Added a sound signal before the BTR departs from its stop point;</li>
-<li>Improved the hit registration when the player tilts in quick succession.</li>
-</ul>
-<h4>List of fixes</h4>
-<ul style="list-style-type: disc;">
-<li>Fixed the geometry and settings for locations, aimed at more accurate operation of the vaulting and climbing mechanics, added the ability to vault from the previously unblocked positions, for example, the windows of the Health Resort;</li>
-<li>Fixed the AI behavior when using stationary weapons;</li>
-<li>Fixed the damage calculation algorithm for limb penetration;</li>
-<li>Fixed the inability to pick up loot at the Terrakot business center on Streets of Tarkov;</li>
-<li>Fixed the significant FPS drop in offline raids after changing the "Vaulting over medium obstacles" option in the settings to "Auto";</li>
-<li>Fixed the lack of damage registration after ricochet in certain cases;</li>
-<li>Fixed the visual effect of painkillers when using NVGs;</li>
-<li>Fixed the inability to view a player's profile when using the Flea Market;</li>
-<li>Fixed the incorrect damage to the player when walking into a non-moving BTR;</li>
-<li>Returned the display of ricochet chance info for helmets;</li>
-<li>Fixed the incorrect camera tilt if the player was leaning while aimed shooting.</li>
-</ul>]]></description>
-<content:encoded><![CDATA[<p>We present the Escape from Tarkov 0.14.5.0 patch notes.</p>
-<h4>List of changes</h4>
-<h1>Started the first iteration of the seasons system:</h1>
-<ul>
-<li>The season change implies a change in the visual part of the locations, ambient sound, and weather effects;</li>
-<li>Early spring will be available in this update;</li>
-<li>Other seasons corresponding to the calendar seasons will be added in future updates.</li>
-</ul>
-<h1>Added the BTR-82A to Woods, traveling between different stop points:</h1>
-<ul style="list-style-type: square;">
-<li>Scav Bunker;</li>
-<li>Sunken Village;</li>
-<li>Old Sawmill;</li>
-<li>Sawmill;</li>
-<li>USEC Checkpoint;</li>
-<li>Emercom Base;</li>
-<li>Junction.</li>
-</ul>
-<ul style="list-style-type: disc;">
-<li>Added a detailed suspension system to the BTR for more realistic rough terrain movement;</li>
-<li>Opened the gates at the Northern and Southern UN Roadblock exits to allow the BTR to drive outside the location. These exits are under sniper fire beyond the gates.</li>
-</ul>
-<h1>Updated the matching system for Ground Zero:</h1>
-<p>The system divides players into beginners (up to level 20 inclusive) and experienced players (level 21 and above), matchmaking for these groups will be separate:</p>
-<ul style="list-style-type: disc;">
-<li>Ground Zero will be available to all players without level restrictions;</li>
-<li>For experienced players, there will be a modified version of Ground Zero with:
-<ul>
-<li>Increased difficulty of Scavs;</li>
-<li>Chance to find rare loot;</li>
-<li>Possibility of an Airdrop plane appearing, as well as the option to call in an Airdrop with a red flare;</li>
-<li>Possibility of Scav Boss Kollontay appearing;</li>
-</ul>
-</li>
-<li>If there is at least one player in the group with a level higher than 20, all players will receive a warning for selecting Ground Zero for experienced players;</li>
-<li>When playing as a Scav, the matching is independent of the player's level;</li>
-<li>In co-op practice mode, access to Ground Zero is also independent of the player's level;</li>
-<li>Quests "First in Line", "Shooting Cans", "Luxurious Life", "Burning Rubber" and "Saving the Mole" will no longer fail after the player reaches level 20;</li>
-<li>Added Ground Zero objectives for the following quests: "A Shooter Born in Heaven", "The Guide", "Peacekeeping Mission", "The Survivalist Path - Eagle-Owl", "Escort", "Slaughterhouse" and "Information Source";</li>
-<li>Added daily and weekly tasks for Ground Zero.</li>
-</ul>
-<h1>Adjusted the sound system:</h1>
-<ul style="list-style-type: disc;">
-<li>Updated the ambient sound to match the current season in the game;</li>
-<li>Wind volume now depends on its strength in the raid;</li>
-<li>Updated the indoor rain ambient;</li>
-<li>Added smoother transitions between day and night ambient;</li>
-<li>Added smoother transitions between indoor and outdoor ambient;</li>
-<li>Improved the audibility through door and window openings;</li>
-<li>Added the external sound suppression while inside the BTR.</li>
-</ul>
-<h1>UI improvements:</h1>
-<ul style="list-style-type: disc;">
-<li>Added the damage and penetration stats to the ammo inspector screen. When hovering over the penetration sat, you can see the penetration chance against certain armor classes;</li>
-<li>Improved the Skills menu interface:
-<ul>
-<li>Added descriptions to skill leveling methods;</li>
-<li>Numerical values of bonuses are now displayed in tenths;</li>
-<li>Added a green skill progress bar, displaying how many skill points you have gained during the raid.</li>
-</ul>
-</li>
-<li>Added the ability to view a player's profile via their dogtag and on the lobby screen;</li>
-<li>Added the ability to report a player on their profile page;</li>
-<li>Added a button for the dogtag bonuses information in the Hall of Fame zone.</li>
-</ul>
-<h1>Other changes:</h1>
-<ul style="list-style-type: disc;">
-<li>Optimized the algorithm of searching for cover for AI;</li>
-<li>Changed the lighting inside the ULTRA mall on Interchange;</li>
-<li>Added a sound signal before the BTR departs from its stop point;</li>
-<li>Improved the hit registration when the player tilts in quick succession.</li>
-</ul>
-<h4>List of fixes</h4>
-<ul style="list-style-type: disc;">
-<li>Fixed the geometry and settings for locations, aimed at more accurate operation of the vaulting and climbing mechanics, added the ability to vault from the previously unblocked positions, for example, the windows of the Health Resort;</li>
-<li>Fixed the AI behavior when using stationary weapons;</li>
-<li>Fixed the damage calculation algorithm for limb penetration;</li>
-<li>Fixed the inability to pick up loot at the Terrakot business center on Streets of Tarkov;</li>
-<li>Fixed the significant FPS drop in offline raids after changing the "Vaulting over medium obstacles" option in the settings to "Auto";</li>
-<li>Fixed the lack of damage registration after ricochet in certain cases;</li>
-<li>Fixed the visual effect of painkillers when using NVGs;</li>
-<li>Fixed the inability to view a player's profile when using the Flea Market;</li>
-<li>Fixed the incorrect damage to the player when walking into a non-moving BTR;</li>
-<li>Returned the display of ricochet chance info for helmets;</li>
-<li>Fixed the incorrect camera tilt if the player was leaning while aimed shooting.</li>
 </ul>]]></content:encoded>
 </item>
 </channel>
